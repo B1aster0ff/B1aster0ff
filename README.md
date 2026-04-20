@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hello, I'm Angel! 🚀
 
-<!--
-**B1aster0ff/B1aster0ff** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi! I'm Angel but you can call me **Blaster**, an 8th-semester Aerospace Engineering student. My technical focus lies at the intersection of applied physics and computing: from propulsion systems and GNC (Guidance, Navigation, and Control) to developing GUIs for flight computers. Passionate about extracting insights from complex data to optimize aerospace systems. I'm always open to collaborating on challenging projects. Let's blast off!
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech Stack & Tools
+- **Languages:** Python, C++, MATLAB
+- **Engineering:** LaTeX, Propulsion Modeling, GNC
+- **Tools:** Git, VS Code, Betaflight, Simulation Environments
+- **Focus Areas:** Data Science, Graphical User Interfaces (GUIs), Embedded Systems
+
+### ⚡ Currently Working On
+- **Thesis:** Developing GNC control systems for rocketry.
+- **Automation:** Implementing workflows for technical data management.
+- **Hardware:** Developing visualization tools for flight telemetry.
+
+### 📬 Contact
+Looking for collaboration or want to discuss aerospace, rocketry, or data? Let's talk!
+
+- **LinkedIn:** [www.linkedin.com/in/angel-camacho-gonzaléz-b30378258]
+- **Email:** [camacho.angelito2003@gmail.com]
+
+
+---
+*“Ad astra per aspera”*
